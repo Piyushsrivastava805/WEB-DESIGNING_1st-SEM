@@ -80,3 +80,10 @@ The repository contains 18 assignments:
 
 **Developed by Piyush Srivastava**  
 ABES Engineering College | B.Tech CSE (AI & ML)
+
+## HTML Validation
+- All pages use a valid HTML document structure.
+- Images include appropriate alternative text.
+- Form controls use associated labels.
+- Tables use appropriate header cells.
+- External stylesheets are linked locally.
