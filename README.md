@@ -102,3 +102,8 @@ ABES Engineering College | B.Tech CSE (AI & ML)
 1. Clone or download the repository.
 2. Open the project folder in VS Code.
 3. Open any HTML file in a browser.
+
+## Repository Notes
+- Practical and assignment files are maintained separately.
+- External CSS files are kept alongside their HTML pages.
+- PA1.html is maintained as a separate assessment file.
