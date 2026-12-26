@@ -93,3 +93,7 @@ ABES Engineering College | B.Tech CSE (AI & ML)
 - assignment1.html to assignment18.html: Web Designing assignments.
 - PA1.html: Separate practical assessment file.
 - CSS files: External styling for selected pages.
+
+## Technologies Used
+- HTML5 for webpage structure.
+- CSS3 for styling and responsive layouts.
