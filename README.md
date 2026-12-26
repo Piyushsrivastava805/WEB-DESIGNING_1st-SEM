@@ -97,3 +97,8 @@ ABES Engineering College | B.Tech CSE (AI & ML)
 ## Technologies Used
 - HTML5 for webpage structure.
 - CSS3 for styling and responsive layouts.
+
+## How to Run
+1. Clone or download the repository.
+2. Open the project folder in VS Code.
+3. Open any HTML file in a browser.
