@@ -87,3 +87,9 @@ ABES Engineering College | B.Tech CSE (AI & ML)
 - Form controls use associated labels.
 - Tables use appropriate header cells.
 - External stylesheets are linked locally.
+
+## Project Structure
+- exp_1.html to exp_10.html: Web Designing practicals.
+- assignment1.html to assignment18.html: Web Designing assignments.
+- PA1.html: Separate practical assessment file.
+- CSS files: External styling for selected pages.
